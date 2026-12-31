@@ -33,3 +33,12 @@
 .figure-grid img{object-fit:contain}
 @media(max-width:900px){.hero-visual{min-height:360px}.hero-slide-frame{max-width:600px}}
 @media(max-width:650px){.hero-visual{min-height:auto;padding:20px 0 28px}.hero-slide-frame{width:100%;padding:9px}.hero-slide-frame figcaption{padding:12px 6px 4px}.project-image.training-preview,.project-image.volunteer,.project-image.simulation{padding:49px 14px 13px}.case-showcase .featured-slide{padding:9px}.case-showcase .featured-slide figcaption{padding:14px 7px 7px}}
+
+/* Keep primary navigation available on small screens without a tall sticky header. */
+@media(max-width:650px){
+  .nav{position:static}
+  .nav-inner{min-height:68px;flex-direction:column;align-items:stretch;gap:4px;padding-block:12px}
+  .navlinks{display:flex;flex-wrap:wrap;align-items:center;gap:0 16px}
+  .navlinks a,.navlinks a:not(.nav-cta){display:inline-flex;align-items:center;min-height:44px}
+  .navlinks .nav-cta{min-height:44px;margin-block:2px}
+}
